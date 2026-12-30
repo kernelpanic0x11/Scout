@@ -1,0 +1,9 @@
+.pio/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.DS_Store
+*.bin
+*.jsonl
+backups/

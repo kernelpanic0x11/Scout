@@ -1,0 +1,12 @@
+# Partition table for Flock Scout, 4 MB flash.
+#
+# The defaults split the flash into two 1.25 MB app slots for over-the-air
+# updates, which this board does not use, and the firmware already fills 92% of
+# one of them. One app slot of 2 MB instead leaves the other 2 MB for the drive
+# log, which is the part that has to hold a long afternoon.
+#
+# name,     type, subtype, offset,    size
+nvs,        data, nvs,     0x9000,    0x4000
+otadata,    data, ota,     0xd000,    0x2000
+app0,       app,  ota_0,   0x10000,   0x200000
+spiffs,     data, spiffs,  0x210000,  0x1f0000
